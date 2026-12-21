@@ -23,13 +23,13 @@ At Pepperstone, I own the direction of mobile automation using Maestro across iO
 
 Independent, AI-assisted reference implementations with original demo systems, reproducible tests, CI and architecture notes.
 
-| Project | Demonstrates | Local verification |
+| Project | Demonstrates | Verified test run |
 | --- | --- | --- |
-| [Maestro Mobile Automation](https://github.com/nikolaipenkev/maestro-mobile-automation) | Deterministic Android state, reusable flows and emulator CI | 6 YAML definitions validated; device run pending |
-| [Playwright Quality Framework](https://github.com/nikolaipenkev/playwright-quality-framework) | TypeScript fixtures, cross-browser testing and reports | 12/12 passed |
-| [API Testing Framework](https://github.com/nikolaipenkev/api-testing-framework) | HTTP contracts, idempotency, concurrent debits and balance invariants | 9/9 passed |
+| [![MAESTRO MOBILE](https://img.shields.io/badge/MAESTRO_MOBILE-087F81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev/maestro-mobile-automation) | Deterministic Android state, reusable flows and emulator CI | [![5/5 device tests passed](https://img.shields.io/badge/5%2F5_device_tests-passed-238636?style=flat-square)](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/runs/50858650265) [![CI](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/workflows/ci.yml) |
+| [![PLAYWRIGHT WEB](https://img.shields.io/badge/PLAYWRIGHT_WEB-2EAD33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev/playwright-quality-framework) | TypeScript fixtures, cross-browser testing and reports | [![12/12 browser tests passed](https://img.shields.io/badge/12%2F12_browser_tests-passed-238636?style=flat-square)](https://github.com/nikolaipenkev/playwright-quality-framework/actions/runs/50858246912) [![CI](https://github.com/nikolaipenkev/playwright-quality-framework/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikolaipenkev/playwright-quality-framework/actions/workflows/ci.yml) |
+| [![API TESTING](https://img.shields.io/badge/API_TESTING-3178C6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev/api-testing-framework) | HTTP contracts, idempotency, concurrent debits and balance invariants | [![9/9 API tests passed](https://img.shields.io/badge/9%2F9_API_tests-passed-238636?style=flat-square)](https://github.com/nikolaipenkev/api-testing-framework/actions/runs/50856301025) [![CI](https://github.com/nikolaipenkev/api-testing-framework/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikolaipenkev/api-testing-framework/actions/workflows/ci.yml) |
 
-Hosted CI status is tracked in each repository. These projects do not use employer code or data.
+Test counts link to verified GitHub Actions runs; workflow badges reflect ongoing CI status. These projects do not use employer code or data.
 
 ---
 
