@@ -1,9 +1,21 @@
 # Nikolai Penkev
-**Software Development Engineer in Test (SDET) / QA Engineer**
 
-SDET with hands-on experience in automated and manual testing for web, mobile applications and APIs. Strong focus on test automation, quality processes, and close collaboration with development teams to ensure reliable, high-quality software.
+**Senior Test Automation Engineer | Quality Engineering | Mobile, Web & API | FinTech**
 
+I build reliable, maintainable automation systems and help engineering teams make better release decisions. My work spans mobile, browser and API testing, with a focus on framework ownership, deterministic test data, CI/CD and risk-based quality strategy.
 
+At Pepperstone, I own the direction of mobile automation using Maestro across iOS and Android. Previously, I worked on e-commerce and SaaS products in Denmark, combining exploratory testing, framework design and cross-functional delivery.
+
+## Engineering focus
+
+| Area | Approach |
+| --- | --- |
+| Automation architecture | Reusable test components, stable selectors and independent scenarios |
+| Mobile quality | Deterministic state, critical user journeys and actionable failure evidence |
+| Continuous testing | CI gates, smoke/regression separation and reliable reporting |
+| Quality leadership | Risk assessment, mentoring, collaboration and maintainable standards |
+
+[Connect on LinkedIn](https://www.linkedin.com/in/nikolai-penkev/) · [View repositories](https://github.com/nikolaipenkev?tab=repositories)
 
 ---
 
@@ -74,7 +86,7 @@ Software Development (Java, UML), Data Structures & Algorithms, Scrum/XP, Unity,
 ---
 
 ## Links
-[![GitHub](https://img.shields.io/badge/GitHub-%40nikolai--penkev-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolai-penkev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikolai-penkev/) [![CV](https://img.shields.io/badge/CV-Download-brightgreen?style=for-the-badge&logo=readthedocs)](https://bold.pro/my/nikolai-penkev/397r)
+[![GitHub](https://img.shields.io/badge/GitHub-%40nikolaipenkev-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikolai-penkev/) [![CV](https://img.shields.io/badge/CV-Download-brightgreen?style=for-the-badge&logo=readthedocs)](https://bold.pro/my/nikolai-penkev/397r)
 
 ---
 
