@@ -2,6 +2,8 @@
 
 **Senior Automation Engineer | Quality Engineering | Mobile, Web & API | FinTech**
 
+[![View CV](https://img.shields.io/badge/View_CV-238636?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/nikolaipenkev/resume) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikolai-penkev/) [![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev?tab=repositories)
+
 I build reliable, maintainable automation systems and help engineering teams make better release decisions. My work spans mobile, browser and API testing, with a focus on framework ownership, deterministic test data, CI/CD and risk-based quality strategy.
 
 At Pepperstone, I own the direction of mobile automation using Maestro across iOS and Android. Previously, I worked on e-commerce and SaaS products in Denmark, combining exploratory testing, framework design and cross-functional delivery.
@@ -14,8 +16,6 @@ At Pepperstone, I own the direction of mobile automation using Maestro across iO
 | Mobile quality | Deterministic state, critical user journeys and actionable failure evidence |
 | Continuous testing | CI gates, smoke/regression separation and reliable reporting |
 | Quality leadership | Risk assessment, mentoring, collaboration and maintainable standards |
-
-[View my CV](https://github.com/nikolaipenkev/resume) · [Connect on LinkedIn](https://www.linkedin.com/in/nikolai-penkev/) · [View repositories](https://github.com/nikolaipenkev?tab=repositories)
 
 ---
 
