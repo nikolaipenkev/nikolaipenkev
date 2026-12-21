@@ -19,6 +19,20 @@ At Pepperstone, I own the direction of mobile automation using Maestro across iO
 
 ---
 
+## Featured portfolio projects
+
+Independent, AI-assisted reference implementations with original demo systems, reproducible tests, CI and architecture notes.
+
+| Project | Demonstrates | Local verification |
+| --- | --- | --- |
+| [Maestro Mobile Automation](https://github.com/nikolaipenkev/maestro-mobile-automation) | Deterministic Android state, reusable flows and emulator CI | 6 YAML definitions validated; device run pending |
+| [Playwright Quality Framework](https://github.com/nikolaipenkev/playwright-quality-framework) | TypeScript fixtures, cross-browser testing and reports | 12/12 passed |
+| [API Testing Framework](https://github.com/nikolaipenkev/api-testing-framework) | HTTP contracts, idempotency, concurrent debits and balance invariants | 9/9 passed |
+
+Hosted CI status is tracked in each repository. These projects do not use employer code or data.
+
+---
+
 ## Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
