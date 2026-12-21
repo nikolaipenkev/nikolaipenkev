@@ -1,6 +1,6 @@
 # Nikolai Penkev
 
-**Senior Test Automation Engineer | Quality Engineering | Mobile, Web & API | FinTech**
+**Senior Automation Engineer | Quality Engineering | Mobile, Web & API | FinTech**
 
 I build reliable, maintainable automation systems and help engineering teams make better release decisions. My work spans mobile, browser and API testing, with a focus on framework ownership, deterministic test data, CI/CD and risk-based quality strategy.
 
@@ -15,7 +15,7 @@ At Pepperstone, I own the direction of mobile automation using Maestro across iO
 | Continuous testing | CI gates, smoke/regression separation and reliable reporting |
 | Quality leadership | Risk assessment, mentoring, collaboration and maintainable standards |
 
-[Connect on LinkedIn](https://www.linkedin.com/in/nikolai-penkev/) · [View repositories](https://github.com/nikolaipenkev?tab=repositories)
+[View my CV](https://github.com/nikolaipenkev/resume) · [Connect on LinkedIn](https://www.linkedin.com/in/nikolai-penkev/) · [View repositories](https://github.com/nikolaipenkev?tab=repositories)
 
 ---
 
@@ -45,11 +45,9 @@ Hosted CI status is tracked in each repository. These projects do not use employ
 
 ---
 
----
-
 ## Experience
 
-**Senior Test Automation Engineer — Pepperstone (Limassol, Cyprus)** [![Pepperstone](https://img.shields.io/badge/Pepperstone-Website-blue?style=flat-square)](https://www.pepperstone.com)  
+**Senior Automation Engineer — Pepperstone (Limassol, Cyprus)** [![Pepperstone](https://img.shields.io/badge/Pepperstone-Website-blue?style=flat-square)](https://www.pepperstone.com)  
 ![Nov%202025%E2%80%93Present](https://img.shields.io/badge/Nov%202025%E2%80%93Present-blue?style=for-the-badge&logo=calendar)  
 As part of a cross-functional Agile team, responsible for owning and driving the mobile test automation effort for a complex mobile application. Ensures product quality by defining and implementing a comprehensive mobile automation strategy, with a strong focus on reliability, scalability, and maintainability.
 
@@ -100,7 +98,9 @@ Software Development (Java, UML), Data Structures & Algorithms, Scrum/XP, Unity,
 ---
 
 ## Links
-[![GitHub](https://img.shields.io/badge/GitHub-%40nikolaipenkev-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikolai-penkev/) [![CV](https://img.shields.io/badge/CV-Download-brightgreen?style=for-the-badge&logo=readthedocs)](https://bold.pro/my/nikolai-penkev/397r)
+[![GitHub](https://img.shields.io/badge/GitHub-%40nikolaipenkev-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikolaipenkev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikolai-penkev/) [![CV](https://img.shields.io/badge/CV-View-brightgreen?style=for-the-badge&logo=readthedocs)](https://github.com/nikolaipenkev/resume)
+
+[Previous CV](https://bold.pro/my/nikolai-penkev/397r)
 
 ---
 
